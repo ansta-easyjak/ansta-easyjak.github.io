@@ -2029,7 +2029,7 @@ const SONGS = [
     "title_ja": "Ludus Purgatorii",
     "title_ja_reading": "るどぅす ぷるがとりい",
     "title_ko": "Ludus Purgatorii",
-    "title_ko_reading": "루두스 푸르가토리이",
+    "title_ko_reading": "루두스 푸르가토리이 언데덴",
     "title_en": "Ludus Purgatorii",
     "title_en_reading": null,
     "totalNotes": 142,
