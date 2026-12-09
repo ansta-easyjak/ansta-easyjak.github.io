@@ -1,5 +1,5 @@
 // songs.js — easyjak 곡 데이터 & 모델 파라미터
-// 총 327곡 | R²=0.9803 | MAE=2.03콤보
+// 총 328곡 | R²=0.9802 | MAE=2.04콤보
 // ※ enstars_regression_v3.py 로 자동 생성 — 직접 수정 비권장
 
 const SONGS = [
@@ -577,7 +577,7 @@ const SONGS = [
     "category": "starmaker",
     "video": "https://youtu.be/Yg6LdDOISS0",
     "videoClear": "https://youtu.be/Yg6LdDOISS0?t=60",
-    "predicted": 77
+    "predicted": 78
   },
   {
     "type": "Sparkle",
@@ -2020,6 +2020,29 @@ const SONGS = [
     "predicted": 77
   },
   {
+    "type": "Glitter",
+    "unit": "Eden / UNDEAD",
+    "units": [
+      "Eden",
+      "UNDEAD"
+    ],
+    "title_ja": "Ludus Purgatorii",
+    "title_ja_reading": "るどぅす ぷるがとりい",
+    "title_ko": "Ludus Purgatorii",
+    "title_ko_reading": "루두스 푸르가토리이",
+    "title_en": "Ludus Purgatorii",
+    "title_en_reading": null,
+    "totalNotes": 142,
+    "duration": "2:48",
+    "etStart": 115,
+    "etEnd": 134,
+    "measured": 81,
+    "category": "cosmic",
+    "video": "https://youtu.be/AKcOBHtqfG4",
+    "videoClear": "https://youtu.be/AKcOBHtqfG4?t=84",
+    "predicted": 79
+  },
+  {
     "type": "Flash",
     "unit": "Eve",
     "units": [
@@ -2703,7 +2726,7 @@ const SONGS = [
     "category": "cosmic",
     "video": "https://youtu.be/3ZZst-pAJ8M",
     "videoClear": "https://youtu.be/3ZZst-pAJ8M?t=79",
-    "predicted": 99
+    "predicted": 98
   },
   {
     "type": "Brilliant",
@@ -2791,7 +2814,7 @@ const SONGS = [
     "category": "cosmic",
     "video": "https://youtu.be/VFlMY2s2bZw",
     "videoClear": "https://youtu.be/VFlMY2s2bZw?t=83",
-    "predicted": 98
+    "predicted": 97
   },
   {
     "type": "Flash",
@@ -3231,8 +3254,8 @@ const SONGS = [
     "etEnd": 146,
     "measured": 99,
     "category": "cosmic",
-    "video": "https://youtu.be/dtN3zklHi-k",
-    "videoClear": "https://youtu.be/dtN3zklHi-k?t=62",
+    "video": "https://youtu.be/FTgtSaEKowk",
+    "videoClear": "https://youtu.be/FTgtSaEKowk?t=62",
     "predicted": 99
   },
   {
@@ -4024,10 +4047,10 @@ const SONGS = [
     "duration": "2:47",
     "etStart": 69,
     "etEnd": 110,
-    "measured": null,
+    "measured": 107,
     "category": "rhythm_link",
     "video": "https://youtu.be/stcKcvqKbho",
-    "videoClear": "https://youtu.be/stcKcvqKbho?t=81",
+    "videoClear": "https://youtu.be/stcKcvqKbho?t=87",
     "predicted": 105
   },
   {
@@ -4094,7 +4117,7 @@ const SONGS = [
     "category": "rhythm_link",
     "video": "https://youtu.be/OZ7KKezqPpw",
     "videoClear": "https://youtu.be/OZ7KKezqPpw?t=67",
-    "predicted": 73
+    "predicted": 74
   },
   {
     "type": "Sparkle",
@@ -7214,26 +7237,26 @@ const SONGS = [
     "duration": "2:49",
     "etStart": 0,
     "etEnd": 0,
-    "measured": null,
+    "measured": 95,
     "category": "others",
     "video": "https://youtu.be/hmZJXkDE8NY",
-    "videoClear": "https://youtu.be/hmZJXkDE8NY?t=82",
+    "videoClear": "https://youtu.be/hmZJXkDE8NY?t=93",
     "predicted": 100
   }
 ];
 
 const MODEL_PARAMS = {
-  "intercept": -3.4362580064892967,
+  "intercept": -3.4123353314122937,
   "coefs": [
-    0.5382060881708634,
-    1.046645430525972,
-    5.46220477804886
+    0.5379999188875383,
+    1.1060193450409048,
+    5.427866140959969
   ],
-  "simpleCoef": 0.5323217604943111,
-  "simpleInt": 1.7013494904910544,
-  "meanEtStart": 0.4963577458189932,
-  "meanEtEnd": 0.6743983531022646,
-  "trainSize": 325,
-  "r2": 0.9803378881156452,
-  "mae": 2.0348239634585488
+  "simpleCoef": 0.5320184131259333,
+  "simpleInt": 1.7512565309701955,
+  "meanEtStart": 0.4969147159073898,
+  "meanEtEnd": 0.6749161636225547,
+  "trainSize": 328,
+  "r2": 0.9801638788759783,
+  "mae": 2.0427287945741877
 };
