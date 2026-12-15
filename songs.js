@@ -1,5 +1,5 @@
 // songs.js — easyjak 곡 데이터 & 모델 파라미터
-// 총 328곡 | R²=0.9802 | MAE=2.04콤보
+// 총 329곡 | R²=0.9802 | MAE=2.04콤보
 // ※ enstars_regression_v3.py 로 자동 생성 — 직접 수정 비권장
 
 const SONGS = [
@@ -4406,6 +4406,28 @@ const SONGS = [
     "predicted": 109
   },
   {
+    "type": "Brilliant",
+    "unit": "홍월",
+    "units": [
+      "홍월"
+    ],
+    "title_ja": "白銀の誓願",
+    "title_ja_reading": "はくぎんのせいがん",
+    "title_ko": "백은의 서원",
+    "title_ko_reading": null,
+    "title_en": "Vow of Silver",
+    "title_en_reading": "Hakugin no Seigan",
+    "totalNotes": 165,
+    "duration": "2:47",
+    "etStart": 124,
+    "etEnd": 154,
+    "measured": null,
+    "category": "rhythm_link",
+    "video": "https://youtu.be/YrNkIItVPN4",
+    "videoClear": "https://youtu.be/YrNkIItVPN4?t=81",
+    "predicted": 91
+  },
+  {
     "type": "Sparkle",
     "unit": "MDU",
     "units": [
@@ -5867,7 +5889,7 @@ const SONGS = [
     "title_ja_reading": "せいしょうねんゆうぎ",
     "title_ko": "성소년 유희",
     "title_ko_reading": null,
-    "title_en": "Saintly Boy's Play",
+    "title_en": "Saint Boy's Game",
     "title_en_reading": "Seishonen Yugi",
     "totalNotes": 160,
     "duration": "2:20",

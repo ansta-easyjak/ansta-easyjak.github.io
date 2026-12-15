@@ -4402,6 +4402,28 @@
     "predicted": 109
   },
   {
+    "type": "Brilliant",
+    "unit": "홍월",
+    "units": [
+      "홍월"
+    ],
+    "title_ja": "白銀の誓願",
+    "title_ja_reading": "はくぎんのせいがん",
+    "title_ko": "백은의 서원",
+    "title_ko_reading": null,
+    "title_en": "Vow of Silver",
+    "title_en_reading": "Hakugin no Seigan",
+    "totalNotes": 165,
+    "duration": "2:47",
+    "etStart": 124,
+    "etEnd": 154,
+    "measured": null,
+    "category": "rhythm_link",
+    "video": "https://youtu.be/YrNkIItVPN4",
+    "videoClear": "https://youtu.be/YrNkIItVPN4?t=81",
+    "predicted": 91
+  },
+  {
     "type": "Sparkle",
     "unit": "MDU",
     "units": [
@@ -5863,7 +5885,7 @@
     "title_ja_reading": "せいしょうねんゆうぎ",
     "title_ko": "성소년 유희",
     "title_ko_reading": null,
-    "title_en": "Saintly Boy's Play",
+    "title_en": "Saint Boy's Game",
     "title_en_reading": "Seishonen Yugi",
     "totalNotes": 160,
     "duration": "2:20",
