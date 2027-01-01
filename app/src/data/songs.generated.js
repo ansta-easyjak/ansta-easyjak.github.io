@@ -4421,10 +4421,10 @@ const SONGS = [
     "duration": "2:47",
     "etStart": 124,
     "etEnd": 154,
-    "measured": null,
+    "measured": 92,
     "category": "rhythm_link",
     "video": "https://youtu.be/YrNkIItVPN4",
-    "videoClear": "https://youtu.be/YrNkIItVPN4?t=81",
+    "videoClear": "https://youtu.be/YrNkIItVPN4?t=84",
     "predicted": 91
   },
   {
@@ -7312,19 +7312,19 @@ const SONGS = [
 ];
 
 const MODEL_PARAMS = {
-  "intercept": -3.4123353314122937,
+  "intercept": -3.4191095368536537,
   "coefs": [
-    0.5379999188875383,
-    1.1060193450409048,
-    5.427866140959969
+    0.5380103398604027,
+    1.1200012825937877,
+    5.427976050557803
   ],
-  "simpleCoef": 0.5320184131259333,
-  "simpleInt": 1.7512565309701955,
-  "meanEtStart": 0.4969147159073898,
-  "meanEtEnd": 0.6749161636225547,
-  "trainSize": 328,
-  "r2": 0.9801638788759783,
-  "mae": 2.0427287945741877
+  "simpleCoef": 0.5320545132727745,
+  "simpleInt": 1.7530130179742542,
+  "meanEtStart": 0.49774134069832404,
+  "meanEtEnd": 0.67575518040733,
+  "trainSize": 329,
+  "r2": 0.9801618426105612,
+  "mae": 2.0387744544042596
 };
 
 export { SONGS, MODEL_PARAMS };

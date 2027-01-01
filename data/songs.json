@@ -4417,10 +4417,10 @@
     "duration": "2:47",
     "etStart": 124,
     "etEnd": 154,
-    "measured": null,
+    "measured": 92,
     "category": "rhythm_link",
     "video": "https://youtu.be/YrNkIItVPN4",
-    "videoClear": "https://youtu.be/YrNkIItVPN4?t=81",
+    "videoClear": "https://youtu.be/YrNkIItVPN4?t=84",
     "predicted": 91
   },
   {

@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "version": "ddb69ef3b89d",
+  "version": "bbd2d32b4306",
   "files": {
-    "songs": "songs.json?v=ddb69ef3b89d",
-    "model": "model.json?v=ddb69ef3b89d"
+    "songs": "songs.json?v=bbd2d32b4306",
+    "model": "model.json?v=bbd2d32b4306"
   },
   "songCount": 331,
-  "measuredCount": 328,
-  "predictedOnlyCount": 3,
+  "measuredCount": 329,
+  "predictedOnlyCount": 2,
   "model": {
-    "trainSize": 328,
-    "r2": 0.9801638788759783,
-    "mae": 2.0427287945741877
+    "trainSize": 329,
+    "r2": 0.9801618426105612,
+    "mae": 2.0387744544042596
   }
 }
