@@ -1,5 +1,5 @@
 // songs.js — easyjak 곡 데이터 & 모델 파라미터
-// 총 329곡 | R²=0.9802 | MAE=2.04콤보
+// 총 331곡 | R²=0.9802 | MAE=2.04콤보
 // ※ enstars_regression_v3.py 로 자동 생성 — 직접 수정 비권장
 
 const SONGS = [
@@ -4516,6 +4516,28 @@ const SONGS = [
     "predicted": 71
   },
   {
+    "type": "Sparkle",
+    "unit": "MDU",
+    "units": [
+      "MDU"
+    ],
+    "title_ja": "Spin",
+    "title_ja_reading": "すぴん",
+    "title_ko": "Spin",
+    "title_ko_reading": "스핀 결승",
+    "title_en": "Spin",
+    "title_en_reading": null,
+    "totalNotes": 166,
+    "duration": "2:25",
+    "etStart": 66,
+    "etEnd": 85,
+    "measured": null,
+    "category": "rhythm_link",
+    "video": "https://youtu.be/tyed5J9t4yA",
+    "videoClear": "https://youtu.be/tyed5J9t4yA?t=70",
+    "predicted": 89
+  },
+  {
     "type": "Glitter",
     "unit": "Knights",
     "units": [
@@ -4866,6 +4888,28 @@ const SONGS = [
     "video": "https://youtu.be/4HxEhn3UljA",
     "videoClear": "https://youtu.be/4HxEhn3UljA?t=84",
     "predicted": 95
+  },
+  {
+    "type": "Brilliant",
+    "unit": "Knights",
+    "units": [
+      "Knights"
+    ],
+    "title_ja": "Gratitude Resonance",
+    "title_ja_reading": "ぐらてぃちゅーど れぞなんす",
+    "title_ko": "Gratitude Resonance",
+    "title_ko_reading": "그래티튜드 레저넌스 결승",
+    "title_en": "Gratitude Resonance",
+    "title_en_reading": null,
+    "totalNotes": 133,
+    "duration": "3:03",
+    "etStart": 28,
+    "etEnd": 40,
+    "measured": null,
+    "category": "new_dimension",
+    "video": "https://youtu.be/pZHrB6Ko1L8",
+    "videoClear": "https://youtu.be/pZHrB6Ko1L8?t=89",
+    "predicted": 70
   },
   {
     "type": "Sparkle",

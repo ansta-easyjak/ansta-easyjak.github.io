@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "1ecefdfa6270",
+  "version": "ddb69ef3b89d",
   "files": {
-    "songs": "songs.json?v=1ecefdfa6270",
-    "model": "model.json?v=1ecefdfa6270"
+    "songs": "songs.json?v=ddb69ef3b89d",
+    "model": "model.json?v=ddb69ef3b89d"
   },
-  "songCount": 329,
+  "songCount": 331,
   "measuredCount": 328,
-  "predictedOnlyCount": 1,
+  "predictedOnlyCount": 3,
   "model": {
     "trainSize": 328,
     "r2": 0.9801638788759783,
